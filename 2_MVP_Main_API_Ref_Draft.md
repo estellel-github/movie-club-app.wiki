@@ -1,5 +1,3 @@
-# 2. MVP Main API Ref Draft
-
 ⚠️ **This is intended as an early draft version, in any case not the most up-to-date reference. For up-to-date status, refer to code / Swagger Docs if available.**
 
 # Movie Club API Documentation

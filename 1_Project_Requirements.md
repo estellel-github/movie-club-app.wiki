@@ -1,5 +1,3 @@
-# 1. Project Requirements
-
 ## MVP - Core Functionalities and User Stories
 
 ### Limited Pre-registration Content

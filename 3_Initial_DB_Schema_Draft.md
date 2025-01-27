@@ -1,5 +1,3 @@
-# 3. Initial DB Schema Draft
-
 ⚠️ **This is an early draft for coding the entities in initial version of the MVP. Any next edits to be made directly in the project without updating this continuously. Will proceed to final update of the [diagram.io](http://diagram.io) version for presentation purposes to match the latest entities**
 
 # Diagram (dbdiagram.io)
