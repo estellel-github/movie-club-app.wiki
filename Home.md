@@ -1,6 +1,6 @@
 # Movie Club App
 
-A social app designed to manage a movie club, allowing users to create accounts, RSVP to events, leave comments, and track activities. The app includes user authentication, password management, and role-based permissions, ensuring a secure and interactive platform. It also features public and private event views, with activity logs to keep members updated on the latest discussions and plans.
+_ A social app designed to manage a movie club, allowing users to create accounts, RSVP to events, leave comments, and track activities. The app includes user authentication, password management, and role-based permissions, ensuring a secure and interactive platform. It also features public and private event views, with activity logs to keep members updated on the latest discussions and plans.
 
 # MVP
 
